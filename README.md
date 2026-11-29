@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 6  
-**Latest update (IST):** 2026-11-28  
+**Published topics:** 7  
+**Latest update (IST):** 2026-11-29  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 94
+**Remaining unpublished topics:** 93
 
 ## Categories
 
@@ -31,7 +31,7 @@ A structured collection of small, practical programming lessons, published autom
 | SQL and Databases | 1 | 10 |
 | Git and GitHub | 1 | 10 |
 | Object-Oriented Programming | 1 | 10 |
-| Backend Development | 0 | 10 |
+| Backend Development | 1 | 10 |
 | REST APIs | 0 | 10 |
 | Software Engineering Practices | 0 | 10 |
 | Interview Preparation | 0 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-11-29 | Backend Development | [Read configuration from environment variables](<backend/2026-11-29--backend-env-vars.md>) |
 | 2026-11-28 | Object-Oriented Programming | [Protect invariants with encapsulation](<oop/2026-11-28--oop-encapsulation.md>) |
 | 2026-11-27 | Git and GitHub | [Inspect working-tree changes](<git/2026-11-27--git-status.md>) |
 | 2026-11-26 | SQL and Databases | [Filter database rows with WHERE](<sql/2026-11-26--sql-where-filter.md>) |

@@ -64,6 +64,14 @@
       "category": "rest-api",
       "path": "rest-api/2026-11-30--rest-api-get.md",
       "generated_at_utc": "2026-11-30T08:55:52Z"
+    },
+    {
+      "topic_id": "software-engineering-unit-test",
+      "date_ist": "2026-12-01",
+      "title": "Write a focused unit test",
+      "category": "software-engineering",
+      "path": "software-engineering/2026-12-01--software-engineering-unit-test.md",
+      "generated_at_utc": "2026-11-30T19:45:04Z"
     }
   ]
 }

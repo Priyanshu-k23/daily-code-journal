@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 8  
-**Latest update (IST):** 2026-11-30  
+**Published topics:** 9  
+**Latest update (IST):** 2026-12-01  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 92
+**Remaining unpublished topics:** 91
 
 ## Categories
 
@@ -33,13 +33,14 @@ A structured collection of small, practical programming lessons, published autom
 | Object-Oriented Programming | 1 | 10 |
 | Backend Development | 1 | 10 |
 | REST APIs | 1 | 10 |
-| Software Engineering Practices | 0 | 10 |
+| Software Engineering Practices | 1 | 10 |
 | Interview Preparation | 0 | 10 |
 
 ## Published learning entries
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-01 | Software Engineering Practices | [Write a focused unit test](<software-engineering/2026-12-01--software-engineering-unit-test.md>) |
 | 2026-11-30 | REST APIs | [Read a resource with GET](<rest-api/2026-11-30--rest-api-get.md>) |
 | 2026-11-29 | Backend Development | [Read configuration from environment variables](<backend/2026-11-29--backend-env-vars.md>) |
 | 2026-11-28 | Object-Oriented Programming | [Protect invariants with encapsulation](<oop/2026-11-28--oop-encapsulation.md>) |

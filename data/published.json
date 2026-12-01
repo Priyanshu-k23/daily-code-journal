@@ -72,6 +72,14 @@
       "category": "software-engineering",
       "path": "software-engineering/2026-12-01--software-engineering-unit-test.md",
       "generated_at_utc": "2026-11-30T19:45:04Z"
+    },
+    {
+      "topic_id": "interview-palindrome",
+      "date_ist": "2026-12-02",
+      "title": "Interview: Is a string a palindrome?",
+      "category": "interview",
+      "path": "interview/2026-12-02--interview-palindrome.md",
+      "generated_at_utc": "2026-12-01T21:53:10Z"
     }
   ]
 }

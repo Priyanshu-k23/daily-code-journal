@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 9  
-**Latest update (IST):** 2026-12-01  
+**Published topics:** 10  
+**Latest update (IST):** 2026-12-02  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 91
+**Remaining unpublished topics:** 90
 
 ## Categories
 
@@ -34,12 +34,13 @@ A structured collection of small, practical programming lessons, published autom
 | Backend Development | 1 | 10 |
 | REST APIs | 1 | 10 |
 | Software Engineering Practices | 1 | 10 |
-| Interview Preparation | 0 | 10 |
+| Interview Preparation | 1 | 10 |
 
 ## Published learning entries
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-02 | Interview Preparation | [Interview: Is a string a palindrome?](<interview/2026-12-02--interview-palindrome.md>) |
 | 2026-12-01 | Software Engineering Practices | [Write a focused unit test](<software-engineering/2026-12-01--software-engineering-unit-test.md>) |
 | 2026-11-30 | REST APIs | [Read a resource with GET](<rest-api/2026-11-30--rest-api-get.md>) |
 | 2026-11-29 | Backend Development | [Read configuration from environment variables](<backend/2026-11-29--backend-env-vars.md>) |

@@ -53,6 +53,7 @@ A structured collection of small, practical programming lessons, published autom
 
 ## Bonus lessons
 
+- 2026-12-01 (IST) · [Test pagination at its boundaries](bonus/2026-12-01--unit-test-boundaries.md)
 - 2026-11-29 (IST) · [Validate a PORT environment variable](bonus/2026-11-29--validate-env-port.md)
 - 2026-11-26 (IST) · [Count missing values with SQL COUNT](bonus/2026-11-26--sql-count-null.md)
 - 2026-11-26 (IST) · [Filter missing values with SQL IS NULL](bonus/2026-11-26--sql-filter-null.md)

@@ -16,16 +16,16 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 10  
-**Latest update (IST):** 2026-12-02  
+**Published topics:** 11  
+**Latest update (IST):** 2026-12-03  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 90
+**Remaining unpublished topics:** 89
 
 ## Categories
 
 | Category | Published | Available in library |
 | --- | ---: | ---: |
-| Python Programming | 1 | 10 |
+| Python Programming | 2 | 10 |
 | Data Structures and Algorithms | 1 | 10 |
 | JavaScript | 1 | 10 |
 | SQL and Databases | 1 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-03 | Python Programming | [Track positions with enumerate](<python/2026-12-03--python-enumerate.md>) |
 | 2026-12-02 | Interview Preparation | [Interview: Is a string a palindrome?](<interview/2026-12-02--interview-palindrome.md>) |
 | 2026-12-01 | Software Engineering Practices | [Write a focused unit test](<software-engineering/2026-12-01--software-engineering-unit-test.md>) |
 | 2026-11-30 | REST APIs | [Read a resource with GET](<rest-api/2026-11-30--rest-api-get.md>) |

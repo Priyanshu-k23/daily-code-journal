@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 15  
-**Latest update (IST):** 2026-12-07  
+**Published topics:** 16  
+**Latest update (IST):** 2026-12-08  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 85
+**Remaining unpublished topics:** 84
 
 ## Categories
 
@@ -30,7 +30,7 @@ A structured collection of small, practical programming lessons, published autom
 | JavaScript | 2 | 10 |
 | SQL and Databases | 2 | 10 |
 | Git and GitHub | 2 | 10 |
-| Object-Oriented Programming | 1 | 10 |
+| Object-Oriented Programming | 2 | 10 |
 | Backend Development | 1 | 10 |
 | REST APIs | 1 | 10 |
 | Software Engineering Practices | 1 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-08 | Object-Oriented Programming | [Reuse and specialize behavior with inheritance](<oop/2026-12-08--oop-inheritance.md>) |
 | 2026-12-07 | Git and GitHub | [Stage only selected changes](<git/2026-12-07--git-add-patch.md>) |
 | 2026-12-06 | SQL and Databases | [Sort query results with ORDER BY](<sql/2026-12-06--sql-order-by.md>) |
 | 2026-12-05 | JavaScript | [Keep matching elements with filter](<javascript/2026-12-05--javascript-filter.md>) |

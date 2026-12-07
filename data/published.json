@@ -120,6 +120,14 @@
       "category": "git",
       "path": "git/2026-12-07--git-add-patch.md",
       "generated_at_utc": "2026-12-07T08:51:55Z"
+    },
+    {
+      "topic_id": "oop-inheritance",
+      "date_ist": "2026-12-08",
+      "title": "Reuse and specialize behavior with inheritance",
+      "category": "oop",
+      "path": "oop/2026-12-08--oop-inheritance.md",
+      "generated_at_utc": "2026-12-07T20:15:15Z"
     }
   ]
 }

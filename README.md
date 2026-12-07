@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 14  
-**Latest update (IST):** 2026-12-06  
+**Published topics:** 15  
+**Latest update (IST):** 2026-12-07  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 86
+**Remaining unpublished topics:** 85
 
 ## Categories
 
@@ -29,7 +29,7 @@ A structured collection of small, practical programming lessons, published autom
 | Data Structures and Algorithms | 2 | 10 |
 | JavaScript | 2 | 10 |
 | SQL and Databases | 2 | 10 |
-| Git and GitHub | 1 | 10 |
+| Git and GitHub | 2 | 10 |
 | Object-Oriented Programming | 1 | 10 |
 | Backend Development | 1 | 10 |
 | REST APIs | 1 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-07 | Git and GitHub | [Stage only selected changes](<git/2026-12-07--git-add-patch.md>) |
 | 2026-12-06 | SQL and Databases | [Sort query results with ORDER BY](<sql/2026-12-06--sql-order-by.md>) |
 | 2026-12-05 | JavaScript | [Keep matching elements with filter](<javascript/2026-12-05--javascript-filter.md>) |
 | 2026-12-04 | Data Structures and Algorithms | [Two Sum with a hash map](<dsa/2026-12-04--dsa-two-sum.md>) |

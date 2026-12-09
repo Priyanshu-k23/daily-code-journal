@@ -136,6 +136,14 @@
       "category": "backend",
       "path": "backend/2026-12-09--backend-input-validation.md",
       "generated_at_utc": "2026-12-08T19:07:24Z"
+    },
+    {
+      "topic_id": "rest-api-post",
+      "date_ist": "2026-12-10",
+      "title": "Create a resource with POST",
+      "category": "rest-api",
+      "path": "rest-api/2026-12-10--rest-api-post.md",
+      "generated_at_utc": "2026-12-09T21:45:32Z"
     }
   ]
 }

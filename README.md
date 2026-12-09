@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 17  
-**Latest update (IST):** 2026-12-09  
+**Published topics:** 18  
+**Latest update (IST):** 2026-12-10  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 83
+**Remaining unpublished topics:** 82
 
 ## Categories
 
@@ -32,7 +32,7 @@ A structured collection of small, practical programming lessons, published autom
 | Git and GitHub | 2 | 10 |
 | Object-Oriented Programming | 2 | 10 |
 | Backend Development | 2 | 10 |
-| REST APIs | 1 | 10 |
+| REST APIs | 2 | 10 |
 | Software Engineering Practices | 1 | 10 |
 | Interview Preparation | 1 | 10 |
 
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-10 | REST APIs | [Create a resource with POST](<rest-api/2026-12-10--rest-api-post.md>) |
 | 2026-12-09 | Backend Development | [Validate business inputs at the boundary](<backend/2026-12-09--backend-input-validation.md>) |
 | 2026-12-08 | Object-Oriented Programming | [Reuse and specialize behavior with inheritance](<oop/2026-12-08--oop-inheritance.md>) |
 | 2026-12-07 | Git and GitHub | [Stage only selected changes](<git/2026-12-07--git-add-patch.md>) |

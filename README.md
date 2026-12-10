@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 18  
-**Latest update (IST):** 2026-12-10  
+**Published topics:** 19  
+**Latest update (IST):** 2026-12-11  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 82
+**Remaining unpublished topics:** 81
 
 ## Categories
 
@@ -33,13 +33,14 @@ A structured collection of small, practical programming lessons, published autom
 | Object-Oriented Programming | 2 | 10 |
 | Backend Development | 2 | 10 |
 | REST APIs | 2 | 10 |
-| Software Engineering Practices | 1 | 10 |
+| Software Engineering Practices | 2 | 10 |
 | Interview Preparation | 1 | 10 |
 
 ## Published learning entries
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-11 | Software Engineering Practices | [Simplify control flow with guard clauses](<software-engineering/2026-12-11--software-engineering-guard-clauses.md>) |
 | 2026-12-10 | REST APIs | [Create a resource with POST](<rest-api/2026-12-10--rest-api-post.md>) |
 | 2026-12-09 | Backend Development | [Validate business inputs at the boundary](<backend/2026-12-09--backend-input-validation.md>) |
 | 2026-12-08 | Object-Oriented Programming | [Reuse and specialize behavior with inheritance](<oop/2026-12-08--oop-inheritance.md>) |

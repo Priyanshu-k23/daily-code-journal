@@ -144,6 +144,14 @@
       "category": "rest-api",
       "path": "rest-api/2026-12-10--rest-api-post.md",
       "generated_at_utc": "2026-12-09T21:45:32Z"
+    },
+    {
+      "topic_id": "software-engineering-guard-clauses",
+      "date_ist": "2026-12-11",
+      "title": "Simplify control flow with guard clauses",
+      "category": "software-engineering",
+      "path": "software-engineering/2026-12-11--software-engineering-guard-clauses.md",
+      "generated_at_utc": "2026-12-10T18:48:35Z"
     }
   ]
 }

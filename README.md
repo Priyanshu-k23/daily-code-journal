@@ -16,16 +16,16 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 20  
-**Latest update (IST):** 2026-12-12  
+**Published topics:** 21  
+**Latest update (IST):** 2026-12-13  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 80
+**Remaining unpublished topics:** 79
 
 ## Categories
 
 | Category | Published | Available in library |
 | --- | ---: | ---: |
-| Python Programming | 2 | 10 |
+| Python Programming | 3 | 10 |
 | Data Structures and Algorithms | 2 | 10 |
 | JavaScript | 2 | 10 |
 | SQL and Databases | 2 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-13 | Python Programming | [Safe dictionary lookup with get](<python/2026-12-13--python-dictionary-get.md>) |
 | 2026-12-12 | Interview Preparation | [Interview: Are two strings anagrams?](<interview/2026-12-12--interview-anagram.md>) |
 | 2026-12-11 | Software Engineering Practices | [Simplify control flow with guard clauses](<software-engineering/2026-12-11--software-engineering-guard-clauses.md>) |
 | 2026-12-10 | REST APIs | [Create a resource with POST](<rest-api/2026-12-10--rest-api-post.md>) |

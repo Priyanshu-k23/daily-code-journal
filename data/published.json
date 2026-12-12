@@ -160,6 +160,14 @@
       "category": "interview",
       "path": "interview/2026-12-12--interview-anagram.md",
       "generated_at_utc": "2026-12-11T20:01:12Z"
+    },
+    {
+      "topic_id": "python-dictionary-get",
+      "date_ist": "2026-12-13",
+      "title": "Safe dictionary lookup with get",
+      "category": "python",
+      "path": "python/2026-12-13--python-dictionary-get.md",
+      "generated_at_utc": "2026-12-12T18:49:28Z"
     }
   ]
 }

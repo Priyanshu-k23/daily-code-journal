@@ -192,6 +192,14 @@
       "category": "sql",
       "path": "sql/2026-12-16--sql-group-by.md",
       "generated_at_utc": "2026-12-15T23:42:39Z"
+    },
+    {
+      "topic_id": "git-log-one-line",
+      "date_ist": "2026-12-17",
+      "title": "Read a concise commit history",
+      "category": "git",
+      "path": "git/2026-12-17--git-log-one-line.md",
+      "generated_at_utc": "2026-12-17T10:24:16Z"
     }
   ]
 }

@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 24  
-**Latest update (IST):** 2026-12-16  
+**Published topics:** 25  
+**Latest update (IST):** 2026-12-17  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 76
+**Remaining unpublished topics:** 75
 
 ## Categories
 
@@ -29,7 +29,7 @@ A structured collection of small, practical programming lessons, published autom
 | Data Structures and Algorithms | 3 | 10 |
 | JavaScript | 3 | 10 |
 | SQL and Databases | 3 | 10 |
-| Git and GitHub | 2 | 10 |
+| Git and GitHub | 3 | 10 |
 | Object-Oriented Programming | 2 | 10 |
 | Backend Development | 2 | 10 |
 | REST APIs | 2 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-17 | Git and GitHub | [Read a concise commit history](<git/2026-12-17--git-log-one-line.md>) |
 | 2026-12-16 | SQL and Databases | [Group rows and count records](<sql/2026-12-16--sql-group-by.md>) |
 | 2026-12-15 | JavaScript | [Aggregate values with reduce](<javascript/2026-12-15--javascript-reduce.md>) |
 | 2026-12-14 | Data Structures and Algorithms | [Validate parentheses with a stack](<dsa/2026-12-14--dsa-valid-parentheses.md>) |

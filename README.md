@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 26  
-**Latest update (IST):** 2026-12-18  
+**Published topics:** 27  
+**Latest update (IST):** 2026-12-19  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 74
+**Remaining unpublished topics:** 73
 
 ## Categories
 
@@ -31,7 +31,7 @@ A structured collection of small, practical programming lessons, published autom
 | SQL and Databases | 3 | 10 |
 | Git and GitHub | 3 | 10 |
 | Object-Oriented Programming | 3 | 10 |
-| Backend Development | 2 | 10 |
+| Backend Development | 3 | 10 |
 | REST APIs | 2 | 10 |
 | Software Engineering Practices | 2 | 10 |
 | Interview Preparation | 2 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-19 | Backend Development | [Calculate offset-based pagination](<backend/2026-12-19--backend-pagination.md>) |
 | 2026-12-18 | Object-Oriented Programming | [Build behavior with composition](<oop/2026-12-18--oop-composition.md>) |
 | 2026-12-17 | Git and GitHub | [Read a concise commit history](<git/2026-12-17--git-log-one-line.md>) |
 | 2026-12-16 | SQL and Databases | [Group rows and count records](<sql/2026-12-16--sql-group-by.md>) |

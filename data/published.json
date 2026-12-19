@@ -208,6 +208,14 @@
       "category": "oop",
       "path": "oop/2026-12-18--oop-composition.md",
       "generated_at_utc": "2026-12-18T09:58:30Z"
+    },
+    {
+      "topic_id": "backend-pagination",
+      "date_ist": "2026-12-19",
+      "title": "Calculate offset-based pagination",
+      "category": "backend",
+      "path": "backend/2026-12-19--backend-pagination.md",
+      "generated_at_utc": "2026-12-19T09:34:53Z"
     }
   ]
 }

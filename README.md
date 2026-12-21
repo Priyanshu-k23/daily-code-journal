@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 28  
-**Latest update (IST):** 2026-12-20  
+**Published topics:** 29  
+**Latest update (IST):** 2026-12-21  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 72
+**Remaining unpublished topics:** 71
 
 ## Categories
 
@@ -33,13 +33,14 @@ A structured collection of small, practical programming lessons, published autom
 | Object-Oriented Programming | 3 | 10 |
 | Backend Development | 3 | 10 |
 | REST APIs | 3 | 10 |
-| Software Engineering Practices | 2 | 10 |
+| Software Engineering Practices | 3 | 10 |
 | Interview Preparation | 2 | 10 |
 
 ## Published learning entries
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-21 | Software Engineering Practices | [Prefer pure transformations when practical](<software-engineering/2026-12-21--software-engineering-pure-functions.md>) |
 | 2026-12-20 | REST APIs | [Replace a resource with PUT](<rest-api/2026-12-20--rest-api-put.md>) |
 | 2026-12-19 | Backend Development | [Calculate offset-based pagination](<backend/2026-12-19--backend-pagination.md>) |
 | 2026-12-18 | Object-Oriented Programming | [Build behavior with composition](<oop/2026-12-18--oop-composition.md>) |

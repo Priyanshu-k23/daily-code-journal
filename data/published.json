@@ -240,6 +240,14 @@
       "category": "interview",
       "path": "interview/2026-12-22--interview-fizzbuzz.md",
       "generated_at_utc": "2026-12-22T10:40:37Z"
+    },
+    {
+      "topic_id": "python-generator-expression",
+      "date_ist": "2026-12-23",
+      "title": "Stream values with a generator expression",
+      "category": "python",
+      "path": "python/2026-12-23--python-generator-expression.md",
+      "generated_at_utc": "2026-12-23T10:44:10Z"
     }
   ]
 }

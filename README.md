@@ -16,16 +16,16 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 30  
-**Latest update (IST):** 2026-12-22  
+**Published topics:** 31  
+**Latest update (IST):** 2026-12-23  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 70
+**Remaining unpublished topics:** 69
 
 ## Categories
 
 | Category | Published | Available in library |
 | --- | ---: | ---: |
-| Python Programming | 3 | 10 |
+| Python Programming | 4 | 10 |
 | Data Structures and Algorithms | 3 | 10 |
 | JavaScript | 3 | 10 |
 | SQL and Databases | 3 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-23 | Python Programming | [Stream values with a generator expression](<python/2026-12-23--python-generator-expression.md>) |
 | 2026-12-22 | Interview Preparation | [Interview: FizzBuzz and condition order](<interview/2026-12-22--interview-fizzbuzz.md>) |
 | 2026-12-21 | Software Engineering Practices | [Prefer pure transformations when practical](<software-engineering/2026-12-21--software-engineering-pure-functions.md>) |
 | 2026-12-20 | REST APIs | [Replace a resource with PUT](<rest-api/2026-12-20--rest-api-put.md>) |

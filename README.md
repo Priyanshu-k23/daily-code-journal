@@ -16,17 +16,17 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 31  
-**Latest update (IST):** 2026-12-23  
+**Published topics:** 32  
+**Latest update (IST):** 2026-12-24  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 69
+**Remaining unpublished topics:** 68
 
 ## Categories
 
 | Category | Published | Available in library |
 | --- | ---: | ---: |
 | Python Programming | 4 | 10 |
-| Data Structures and Algorithms | 3 | 10 |
+| Data Structures and Algorithms | 4 | 10 |
 | JavaScript | 3 | 10 |
 | SQL and Databases | 3 | 10 |
 | Git and GitHub | 3 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-24 | Data Structures and Algorithms | [Fixed-size sliding window sum](<dsa/2026-12-24--dsa-sliding-window.md>) |
 | 2026-12-23 | Python Programming | [Stream values with a generator expression](<python/2026-12-23--python-generator-expression.md>) |
 | 2026-12-22 | Interview Preparation | [Interview: FizzBuzz and condition order](<interview/2026-12-22--interview-fizzbuzz.md>) |
 | 2026-12-21 | Software Engineering Practices | [Prefer pure transformations when practical](<software-engineering/2026-12-21--software-engineering-pure-functions.md>) |

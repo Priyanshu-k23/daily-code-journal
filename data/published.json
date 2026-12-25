@@ -256,6 +256,14 @@
       "category": "dsa",
       "path": "dsa/2026-12-24--dsa-sliding-window.md",
       "generated_at_utc": "2026-12-24T10:50:44Z"
+    },
+    {
+      "topic_id": "javascript-destructuring",
+      "date_ist": "2026-12-25",
+      "title": "Extract object fields with destructuring",
+      "category": "javascript",
+      "path": "javascript/2026-12-25--javascript-destructuring.md",
+      "generated_at_utc": "2026-12-25T10:59:26Z"
     }
   ]
 }

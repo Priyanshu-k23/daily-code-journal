@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 33  
-**Latest update (IST):** 2026-12-25  
+**Published topics:** 34  
+**Latest update (IST):** 2026-12-26  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 67
+**Remaining unpublished topics:** 66
 
 ## Categories
 
@@ -28,7 +28,7 @@ A structured collection of small, practical programming lessons, published autom
 | Python Programming | 4 | 10 |
 | Data Structures and Algorithms | 4 | 10 |
 | JavaScript | 4 | 10 |
-| SQL and Databases | 3 | 10 |
+| SQL and Databases | 4 | 10 |
 | Git and GitHub | 3 | 10 |
 | Object-Oriented Programming | 3 | 10 |
 | Backend Development | 3 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-26 | SQL and Databases | [Join related tables with INNER JOIN](<sql/2026-12-26--sql-inner-join.md>) |
 | 2026-12-25 | JavaScript | [Extract object fields with destructuring](<javascript/2026-12-25--javascript-destructuring.md>) |
 | 2026-12-24 | Data Structures and Algorithms | [Fixed-size sliding window sum](<dsa/2026-12-24--dsa-sliding-window.md>) |
 | 2026-12-23 | Python Programming | [Stream values with a generator expression](<python/2026-12-23--python-generator-expression.md>) |

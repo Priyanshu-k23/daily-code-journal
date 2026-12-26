@@ -264,6 +264,14 @@
       "category": "javascript",
       "path": "javascript/2026-12-25--javascript-destructuring.md",
       "generated_at_utc": "2026-12-25T10:59:26Z"
+    },
+    {
+      "topic_id": "sql-inner-join",
+      "date_ist": "2026-12-26",
+      "title": "Join related tables with INNER JOIN",
+      "category": "sql",
+      "path": "sql/2026-12-26--sql-inner-join.md",
+      "generated_at_utc": "2026-12-26T10:31:09Z"
     }
   ]
 }

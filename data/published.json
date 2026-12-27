@@ -272,6 +272,14 @@
       "category": "sql",
       "path": "sql/2026-12-26--sql-inner-join.md",
       "generated_at_utc": "2026-12-26T10:31:09Z"
+    },
+    {
+      "topic_id": "git-diff-cached",
+      "date_ist": "2026-12-27",
+      "title": "Review staged changes before commit",
+      "category": "git",
+      "path": "git/2026-12-27--git-diff-cached.md",
+      "generated_at_utc": "2026-12-27T10:39:38Z"
     }
   ]
 }

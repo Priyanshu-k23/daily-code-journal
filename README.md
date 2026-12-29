@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 36  
-**Latest update (IST):** 2026-12-28  
+**Published topics:** 37  
+**Latest update (IST):** 2026-12-29  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 64
+**Remaining unpublished topics:** 63
 
 ## Categories
 
@@ -31,7 +31,7 @@ A structured collection of small, practical programming lessons, published autom
 | SQL and Databases | 4 | 10 |
 | Git and GitHub | 4 | 10 |
 | Object-Oriented Programming | 4 | 10 |
-| Backend Development | 3 | 10 |
+| Backend Development | 4 | 10 |
 | REST APIs | 3 | 10 |
 | Software Engineering Practices | 3 | 10 |
 | Interview Preparation | 3 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-29 | Backend Development | [Build a small time-to-live cache](<backend/2026-12-29--backend-cache-ttl.md>) |
 | 2026-12-28 | Object-Oriented Programming | [Understand class and instance attributes](<oop/2026-12-28--oop-class-v-instance.md>) |
 | 2026-12-27 | Git and GitHub | [Review staged changes before commit](<git/2026-12-27--git-diff-cached.md>) |
 | 2026-12-26 | SQL and Databases | [Join related tables with INNER JOIN](<sql/2026-12-26--sql-inner-join.md>) |

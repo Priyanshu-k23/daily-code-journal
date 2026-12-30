@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 37  
-**Latest update (IST):** 2026-12-29  
+**Published topics:** 38  
+**Latest update (IST):** 2026-12-30  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 63
+**Remaining unpublished topics:** 62
 
 ## Categories
 
@@ -32,7 +32,7 @@ A structured collection of small, practical programming lessons, published autom
 | Git and GitHub | 4 | 10 |
 | Object-Oriented Programming | 4 | 10 |
 | Backend Development | 4 | 10 |
-| REST APIs | 3 | 10 |
+| REST APIs | 4 | 10 |
 | Software Engineering Practices | 3 | 10 |
 | Interview Preparation | 3 | 10 |
 
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-30 | REST APIs | [Partially update a resource with PATCH](<rest-api/2026-12-30--rest-api-patch.md>) |
 | 2026-12-29 | Backend Development | [Build a small time-to-live cache](<backend/2026-12-29--backend-cache-ttl.md>) |
 | 2026-12-28 | Object-Oriented Programming | [Understand class and instance attributes](<oop/2026-12-28--oop-class-v-instance.md>) |
 | 2026-12-27 | Git and GitHub | [Review staged changes before commit](<git/2026-12-27--git-diff-cached.md>) |

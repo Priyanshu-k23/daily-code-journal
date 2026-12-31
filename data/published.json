@@ -304,6 +304,14 @@
       "category": "rest-api",
       "path": "rest-api/2026-12-30--rest-api-patch.md",
       "generated_at_utc": "2026-12-30T11:09:48Z"
+    },
+    {
+      "topic_id": "software-engineering-type-hints",
+      "date_ist": "2026-12-31",
+      "title": "Document function contracts with type hints",
+      "category": "software-engineering",
+      "path": "software-engineering/2026-12-31--software-engineering-type-hints.md",
+      "generated_at_utc": "2026-12-31T11:28:24Z"
     }
   ]
 }

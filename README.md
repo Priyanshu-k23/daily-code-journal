@@ -16,10 +16,10 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 38  
-**Latest update (IST):** 2026-12-30  
+**Published topics:** 39  
+**Latest update (IST):** 2026-12-31  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 62
+**Remaining unpublished topics:** 61
 
 ## Categories
 
@@ -33,13 +33,14 @@ A structured collection of small, practical programming lessons, published autom
 | Object-Oriented Programming | 4 | 10 |
 | Backend Development | 4 | 10 |
 | REST APIs | 4 | 10 |
-| Software Engineering Practices | 3 | 10 |
+| Software Engineering Practices | 4 | 10 |
 | Interview Preparation | 3 | 10 |
 
 ## Published learning entries
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2026-12-31 | Software Engineering Practices | [Document function contracts with type hints](<software-engineering/2026-12-31--software-engineering-type-hints.md>) |
 | 2026-12-30 | REST APIs | [Partially update a resource with PATCH](<rest-api/2026-12-30--rest-api-patch.md>) |
 | 2026-12-29 | Backend Development | [Build a small time-to-live cache](<backend/2026-12-29--backend-cache-ttl.md>) |
 | 2026-12-28 | Object-Oriented Programming | [Understand class and instance attributes](<oop/2026-12-28--oop-class-v-instance.md>) |

@@ -312,6 +312,14 @@
       "category": "software-engineering",
       "path": "software-engineering/2026-12-31--software-engineering-type-hints.md",
       "generated_at_utc": "2026-12-31T11:28:24Z"
+    },
+    {
+      "topic_id": "interview-first-unique",
+      "date_ist": "2027-01-01",
+      "title": "Interview: First non-repeating character",
+      "category": "interview",
+      "path": "interview/2027-01-01--interview-first-unique.md",
+      "generated_at_utc": "2027-01-01T11:42:59Z"
     }
   ]
 }

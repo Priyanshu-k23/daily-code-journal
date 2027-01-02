@@ -320,6 +320,14 @@
       "category": "interview",
       "path": "interview/2027-01-01--interview-first-unique.md",
       "generated_at_utc": "2027-01-01T11:42:59Z"
+    },
+    {
+      "topic_id": "python-zip",
+      "date_ist": "2027-01-02",
+      "title": "Pair iterables with zip",
+      "category": "python",
+      "path": "python/2027-01-02--python-zip.md",
+      "generated_at_utc": "2027-01-02T10:44:38Z"
     }
   ]
 }

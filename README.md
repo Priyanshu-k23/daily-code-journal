@@ -16,16 +16,16 @@ A structured collection of small, practical programming lessons, published autom
 ## Learning dashboard
 
 <!-- DAILY_ENTRIES_START -->
-**Published topics:** 40  
-**Latest update (IST):** 2027-01-01  
+**Published topics:** 41  
+**Latest update (IST):** 2027-01-02  
 **Reviewed library size:** 100  
-**Remaining unpublished topics:** 60
+**Remaining unpublished topics:** 59
 
 ## Categories
 
 | Category | Published | Available in library |
 | --- | ---: | ---: |
-| Python Programming | 4 | 10 |
+| Python Programming | 5 | 10 |
 | Data Structures and Algorithms | 4 | 10 |
 | JavaScript | 4 | 10 |
 | SQL and Databases | 4 | 10 |
@@ -40,6 +40,7 @@ A structured collection of small, practical programming lessons, published autom
 
 | Date (IST) | Category | Topic |
 | --- | --- | --- |
+| 2027-01-02 | Python Programming | [Pair iterables with zip](<python/2027-01-02--python-zip.md>) |
 | 2027-01-01 | Interview Preparation | [Interview: First non-repeating character](<interview/2027-01-01--interview-first-unique.md>) |
 | 2026-12-31 | Software Engineering Practices | [Document function contracts with type hints](<software-engineering/2026-12-31--software-engineering-type-hints.md>) |
 | 2026-12-30 | REST APIs | [Partially update a resource with PATCH](<rest-api/2026-12-30--rest-api-patch.md>) |
